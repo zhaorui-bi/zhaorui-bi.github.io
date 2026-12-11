@@ -6,7 +6,7 @@
 
 Personal academic homepage of **Zhaorui (Elijah) JIANG**, hosted with GitHub Pages and built as a lightweight Jekyll site.
 
-The site highlights research interests, publications, academic updates, education, research experience, industry experience, and acknowledgements.
+The site highlights research interests, a visual research roadmap, academic updates, selected publications, education, research experience, industry experience, and acknowledgements.
 
 **Live site:** [https://zhaorui-bi.github.io](https://zhaorui-bi.github.io)
 
@@ -16,8 +16,9 @@ This repository contains the source code for a single-page academic portfolio. T
 
 The homepage currently includes:
 
-- A profile header with contact links
+- A profile header with contact links and research interests
 - Recent academic and research news
+- Research roadmap diagram (`img/research-roadmap.jpg`)
 - Selected publications and project links
 - Education history
 - Research and internship experience
@@ -43,8 +44,10 @@ The homepage currently includes:
 |   `-- default.html            # Base layout, navigation, metadata, and footer
 |-- css/
 |   `-- main.css                # Global styles and responsive layout rules
-|-- img/                        # Portraits, logos, paper figures, and static assets
+|-- img/                        # Portraits, logos, paper figures, and diagrams
 |-- _config.yml                 # Jekyll configuration
+|-- robots.txt                  # Search engine crawler directives
+|-- sitemap.xml                 # Sitemap metadata
 `-- .github/workflows/pages.yml # GitHub Pages build and deployment workflow
 ```
 
@@ -79,7 +82,7 @@ Most routine updates can be made in a small number of files:
 | Update profile, news, publications, education, or experience | `index.html` |
 | Update navigation, metadata, footer, or external scripts | `_layouts/default.html` |
 | Update colors, spacing, typography, or responsive behavior | `css/main.css` |
-| Add portraits, logos, or paper figures | `img/` |
+| Add portraits, logos, paper figures, or diagrams | `img/` |
 | Adjust GitHub Pages build behavior | `.github/workflows/pages.yml` |
 
 When adding new image assets, reference them from HTML with an absolute path such as:
@@ -106,7 +109,7 @@ The workflow can also be triggered manually from the repository's GitHub Actions
 - Use descriptive `alt` text for all meaningful images.
 - Compress large portraits, logos, and paper figures before committing.
 - Check external links after publication and profile updates.
-- Review `_layouts/default.html` when updating personal metadata, contact links, or copyright year.
+- Review `_layouts/default.html` and `sitemap.xml` when updating personal metadata, contact links, or release dates.
 
 ## Contact
 

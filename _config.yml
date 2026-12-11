@@ -1,2 +1,4 @@
 name: Zhaorui (Elijah) Jiang, Peking University
 markdown: kramdown
+exclude:
+  - README.md

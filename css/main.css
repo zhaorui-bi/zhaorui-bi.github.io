@@ -230,29 +230,6 @@ p {
   margin-top: 20px;
 }
 
-.profile-status {
-  display: inline-flex;
-  align-items: baseline;
-  width: fit-content;
-  margin-bottom: 16px;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--text);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.26em;
-  text-transform: uppercase;
-}
-
-.profile-status::before,
-.profile-status::after {
-  content: "—";
-  color: var(--red);
-  margin: 0 12px;
-}
-
 .profile-copy h1 {
   margin: 0;
   font-family: var(--font-display);

@@ -638,7 +638,8 @@ p {
   margin-top: 14px;
 }
 
-.mentor-links a {
+.mentor-links a,
+.mentor-links span {
   display: inline-flex;
   align-items: center;
   min-height: auto;

@@ -142,7 +142,8 @@ p {
   border-bottom: 1px solid transparent;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.is-active {
   color: var(--red);
   border-bottom-color: var(--red);
 }
@@ -230,6 +231,7 @@ p {
 
 .profile-photo {
   width: clamp(122px, 14vw, 154px);
+  height: clamp(122px, 14vw, 154px);
   aspect-ratio: 1;
   margin-top: calc(clamp(122px, 14vw, 154px) / -2);
   border: 5px solid var(--surface);
@@ -439,10 +441,30 @@ p {
   margin: 0 auto;
 }
 
+.roadmap-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.roadmap-trigger:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 4px;
+}
+
 .research-figure img {
   width: 100%;
   height: auto;
   border: 1px solid var(--line-soft);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.roadmap-trigger:hover img {
+  border-color: var(--text);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
 .research-caption {
@@ -452,6 +474,81 @@ p {
   font-style: italic;
   text-align: center;
   letter-spacing: 0.01em;
+}
+
+.lightbox {
+  max-width: min(94vw, 1320px);
+  max-height: 92vh;
+  padding: 0;
+  border: 1px solid var(--text);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+}
+
+.lightbox::backdrop {
+  background: rgba(13, 13, 13, 0.78);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+  background: var(--page);
+}
+
+.lightbox-title {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.lightbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lightbox-close {
+  padding: 5px 10px;
+  border: 1px solid var(--text);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease,
+    border-color 160ms ease;
+}
+
+.lightbox-close:hover {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fafafa;
+}
+
+.lightbox-body {
+  padding: 16px;
+  background: var(--surface);
+}
+
+.lightbox-body img {
+  display: block;
+  width: 100%;
+  max-height: calc(92vh - 82px);
+  height: auto;
+  object-fit: contain;
 }
 
 .publication-tag {
@@ -908,6 +1005,7 @@ p {
 
   .profile-photo {
     width: 112px;
+    height: 112px;
     margin-top: -56px;
   }
 
